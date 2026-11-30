@@ -1,0 +1,4 @@
+# Hide files that should not be public
+/.htaccess    /   301
+/README.txt   /   301
+/.forge/*     /   301

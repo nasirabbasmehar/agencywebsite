@@ -1,0 +1,20 @@
+# Cloudflare Pages / Workers static assets headers
+/*
+  X-Content-Type-Options: nosniff
+  Strict-Transport-Security: max-age=31536000
+
+# Send UTF-8 charset in the HTTP header for every page
+/
+  Content-Type: text/html; charset=utf-8
+/about
+  Content-Type: text/html; charset=utf-8
+/services
+  Content-Type: text/html; charset=utf-8
+/portfolio
+  Content-Type: text/html; charset=utf-8
+/testimonials
+  Content-Type: text/html; charset=utf-8
+/location
+  Content-Type: text/html; charset=utf-8
+/contact
+  Content-Type: text/html; charset=utf-8
